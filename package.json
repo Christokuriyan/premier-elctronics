@@ -1,0 +1,28 @@
+{
+  "name": "premier-electronics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern SEO-friendly e-commerce storefront for Premier Electronics, Thrissur — electrical boxes, ABS enclosures, plastic cabinets, IP65 waterproof boxes & electronic accessories with WhatsApp cart checkout.",
+  "scripts": {
+    "predev": "node scripts/generate-indexes.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/generate-indexes.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.10",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.6",
+    "tailwindcss": "^4.1.10",
+    "typescript": "^5.8.3"
+  }
+}
